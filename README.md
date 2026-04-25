@@ -28,6 +28,6 @@ Este projeto tem como objetivo analisar a performance logística com foco em efi
 - DAX
 - Excel
 
-## 📷 Preview
+## Preview
 ![Dashboard](images/dashboard_logistico.JPG)
 
